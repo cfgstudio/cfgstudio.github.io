@@ -1,0 +1,186 @@
+{
+  "animal-hunting": {
+    "genre": "Action",
+    "tagline": "A little patience. A steady aim.",
+    "intro": "Follow the trail into the wilderness. Explore jungle and snow-covered settings, track wildlife, and put your aim to the test in focused hunting missions.",
+    "overview": "Step away from the city and into a world of forest trails, wild animals and carefully timed shots. Choose your weapon, watch your ammunition and work through hunting objectives at your own pace. Core single-player missions can be played offline.",
+    "features": [
+      [
+        "mountain",
+        "Into the wild",
+        "Explore jungle and snow-themed surroundings with a variety of animal encounters."
+      ],
+      [
+        "target",
+        "Make every shot count",
+        "Choose your gun, manage ammunition and build accuracy through practice."
+      ],
+      [
+        "play",
+        "Play at your pace",
+        "Take on offline single-player missions, with optional connected video rewards."
+      ]
+    ]
+  },
+  "4x4-mountain-climb": {
+    "genre": "Driving",
+    "tagline": "The road less ordinary.",
+    "intro": "High roads. Tight turns. No room for hesitation. Take your SUV through a mountain-driving campaign built around balance, timing and precision.",
+    "overview": "Take on 500 progression stages across 10 chapters, from steep climbs to exposed mountain passages. Earn coins for your garage, revisit routes with a saved ghost run and switch between solo driving and races against computer-controlled rivals.",
+    "features": [
+      [
+        "mountain",
+        "A mountain of challenges",
+        "Progress through 500 stages, 10 chapters and level-mastery goals."
+      ],
+      [
+        "car",
+        "Your route. Your ride.",
+        "Unlock vehicles and find the right balance of braking, steering and boost."
+      ],
+      [
+        "flag",
+        "More reasons to drive",
+        "Explore daily missions, weekly expeditions, ghost runs and AI races."
+      ]
+    ]
+  },
+  "aislecraft": {
+    "genre": "Simulation",
+    "tagline": "Your shop. Your rules.",
+    "intro": "Start with a neighborhood grocery store and build your retail story. Stock the shelves, work the checkout and grow your shop one aisle at a time.",
+    "overview": "AisleCraft brings the everyday rhythm of running a supermarket to your phone. Order products, organize your floor, set prices and keep the checkout moving. Reinvest your earnings into more space, better equipment and a retail team of your own.",
+    "features": [
+      [
+        "box",
+        "Keep the shelves full",
+        "Order groceries, arrange products and stay on top of inventory."
+      ],
+      [
+        "scan",
+        "Run the checkout",
+        "Scan items, handle payments and keep the queue moving."
+      ],
+      [
+        "spark",
+        "Make room to grow",
+        "Expand your store, customize its layout and hire your team."
+      ]
+    ]
+  },
+  "offroad-mountain-drive": {
+    "genre": "Driving",
+    "tagline": "Take the scenic route.",
+    "intro": "Leave the straight roads behind. Pick a vehicle and head into a colorful offroad adventure through mountain terrain.",
+    "overview": "An offroad driving adventure centered on mountain scenery and a selection of vehicle models. Get behind the wheel, explore the terrain and enjoy a different kind of drive.",
+    "features": [
+      [
+        "mountain",
+        "Mountain adventure",
+        "Take your driving beyond everyday city roads and into mountain settings."
+      ],
+      [
+        "car",
+        "Choose your vehicle",
+        "Explore the experience with multiple available vehicle models."
+      ],
+      [
+        "compass",
+        "A different perspective",
+        "Enjoy a 3D offroad world built around the journey."
+      ]
+    ]
+  },
+  "velocity-chaos-x": {
+    "genre": "Racing",
+    "tagline": "Find your line. Own the race.",
+    "intro": "Pick your car, learn the track and fight for the finish. Bring your best driving to single races, tournaments and knockout competitions.",
+    "overview": "Velocity Chaos X combines different cars, varied tracks and three ways to compete. Get familiar with the corners, follow the track map and push for a stronger finish across changing racing environments and weather effects.",
+    "features": [
+      [
+        "car",
+        "Find your favorite car",
+        "Choose from a variety of models and get familiar with your ride."
+      ],
+      [
+        "flag",
+        "Three ways to compete",
+        "Take on single-player races, tournaments and elimination-style knockouts."
+      ],
+      [
+        "compass",
+        "Learn every corner",
+        "Master track layouts and keep an eye on the map and your race position."
+      ]
+    ]
+  },
+  "track-master": {
+    "genre": "Racing",
+    "tagline": "Precision is everything.",
+    "intro": "Narrow tracks. Big jumps. One more attempt. Balance speed with control as you take on stunt-driving challenges above, below and beyond the ordinary.",
+    "overview": "Track Master is about keeping your nerve when the road gets narrow. Manage your speed, time your jumps and navigate obstacles across varied environments. Chase better runs, collect medals and unlock vehicles, with ghost runs and AI challenges adding more ways to test your control.",
+    "features": [
+      [
+        "target",
+        "Control over chaos",
+        "Keep your balance and time each move on demanding narrow paths."
+      ],
+      [
+        "mountain",
+        "Beyond the usual route",
+        "Discover sky tracks, mountain terrain, city settings and more."
+      ],
+      [
+        "flag",
+        "Chase a cleaner run",
+        "Improve your best attempts, collect medals and try ghost or AI challenges."
+      ]
+    ]
+  },
+  "taxi-driving": {
+    "genre": "Simulation",
+    "tagline": "Every passenger has a destination.",
+    "intro": "Your next fare is waiting. Pick up passengers, navigate city and offroad routes, and get them to their destination before time runs out.",
+    "overview": "Take the driver’s seat in a taxi game built around pick-up and drop-off missions. Learn your routes, work against the clock and explore both city and offroad driving. The listing also includes a bike-stunts mode for a change of pace.",
+    "features": [
+      [
+        "car",
+        "Take the next fare",
+        "Find your passenger, pick them up and drive to their destination."
+      ],
+      [
+        "compass",
+        "Learn your routes",
+        "Navigate city streets and offroad settings with timed driving goals."
+      ],
+      [
+        "spark",
+        "Switch up the drive",
+        "Explore the additional bike-stunts mode described in the store listing."
+      ]
+    ]
+  },
+  "mountain-climb-4x4": {
+    "genre": "Driving",
+    "tagline": "Adventure around every bend.",
+    "intro": "Take an SUV off the beaten path. Explore mountain routes, test your control on challenging tracks and enjoy an offline driving adventure.",
+    "overview": "Mountain Climb 4x4 Car Games brings together jeep and SUV driving, mountain routes and challenging sky tracks. Choose from multiple vehicles, take on driving missions and find your way through an offroad experience you can play offline.",
+    "features": [
+      [
+        "mountain",
+        "Head for the hills",
+        "Navigate mountain roads and difficult offroad sections."
+      ],
+      [
+        "car",
+        "Choose your ride",
+        "Try different vehicle models across the driving missions."
+      ],
+      [
+        "play",
+        "Keep the adventure going",
+        "Enjoy offline driving, with store availability depending on your region."
+      ]
+    ]
+  }
+}
